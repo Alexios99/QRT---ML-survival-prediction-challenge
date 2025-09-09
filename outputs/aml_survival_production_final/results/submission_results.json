@@ -1,0 +1,87 @@
+{
+  "submission_path": "outputs/aml_survival_production_final/results/submission.csv",
+  "report_path": "outputs/aml_survival_production_final/results/submission_report.json",
+  "validation_results": {
+    "format_valid": true,
+    "errors": [],
+    "warnings": [
+      "Found 1193 IDs not starting with 'P'"
+    ]
+  },
+  "interpretation": {
+    "score_distribution": {
+      "mean": 301.44214293290395,
+      "median": 296.16944757213184,
+      "std": 139.4240160813327,
+      "min": 45.07877910485906,
+      "max": 621.558706587683,
+      "q25": 183.02783543361488,
+      "q75": 403.2380706608292,
+      "iqr": 220.2102352272143
+    },
+    "risk_categories": {
+      "thresholds": {
+        "low_medium_low": 183.02783543361488,
+        "medium_low_medium_high": 296.16944757213184,
+        "medium_high_high": 403.2380706608292
+      },
+      "counts": {
+        "Low": 299,
+        "Medium-Low": 298,
+        "Medium-High": 298,
+        "High": 298
+      },
+      "percentages": {
+        "Low": 25.0628667225482,
+        "Medium-Low": 24.979044425817268,
+        "Medium-High": 24.979044425817268,
+        "High": 24.979044425817268
+      }
+    },
+    "score_interpretation": {
+      "overall_risk_level": "Mixed risk cohort",
+      "score_variability": "Moderate variability - mixed risk levels",
+      "distribution_shape": "approximately symmetric, flatter than normal distribution"
+    }
+  },
+  "summary_stats": {
+    "basic_stats": {
+      "n_patients": 1193,
+      "n_unique_ids": 1193,
+      "mean_risk_score": 301.44214293290395,
+      "median_risk_score": 296.16944757213184,
+      "std_risk_score": 139.4240160813327,
+      "min_risk_score": 45.07877910485906,
+      "max_risk_score": 621.558706587683
+    },
+    "percentile_stats": {
+      "p1": 64.4753088829559,
+      "p5": 94.92118807675469,
+      "p10": 122.05525766002269,
+      "p25": 183.02783543361488,
+      "p50": 296.16944757213184,
+      "p75": 403.2380706608292,
+      "p90": 499.48039908929314,
+      "p95": 543.043338750637,
+      "p99": 598.3892484222738
+    },
+    "quality_metrics": {
+      "has_missing_scores": "False",
+      "has_infinite_scores": "False",
+      "has_negative_scores": "False",
+      "score_range": 576.4799274828239,
+      "coefficient_of_variation": 0.4625233045545532
+    },
+    "generation_info": {
+      "timestamp": "2025-09-09T18:49:17.280598",
+      "submission_format": "challenge",
+      "validation_enabled": true
+    },
+    "metadata": {
+      "experiment_name": "aml_survival_production_final",
+      "model_type": "ensemble",
+      "n_models": 4
+    }
+  },
+  "n_predictions": 1193
+}

@@ -1,0 +1,63 @@
+data:
+  clinical_test_path: X_test/clinical_test.csv
+  clinical_train_path: X_train/clinical_train.csv
+  max_missing_rate: 0.5
+  min_patients_per_site: 10
+  molecular_test_path: X_test/molecular_test.csv
+  molecular_train_path: X_train/molecular_train.csv
+  target_train_path: target_train.csv
+evaluation:
+  calibration_bins: 10
+  confidence_level: 0.95
+  evaluation_time: 7.0
+  n_bootstrap: 1000
+experiment_name: aml_survival_baseline
+log_level: INFO
+model:
+  cox_alpha_range:
+  - 0.001
+  - 0.01
+  - 0.1
+  - 1.0
+  - 10.0
+  cox_l1_ratio_range:
+  - 0.0
+  - 0.1
+  - 0.5
+  - 0.7
+  - 0.9
+  - 1.0
+  n_cv_folds: 5
+  n_inner_cv_folds: 3
+  random_state: 42
+  rsf_max_depth_range:
+  - 3
+  - 5
+  - 10
+  - null
+  rsf_min_samples_split_range:
+  - 2
+  - 5
+  - 10
+  - 20
+  rsf_n_estimators_range:
+  - 50
+  - 100
+  - 200
+  - 500
+  xgb_learning_rate_range:
+  - 0.01
+  - 0.05
+  - 0.1
+  - 0.2
+  xgb_max_depth_range:
+  - 3
+  - 5
+  - 7
+  - 10
+  xgb_subsample_range:
+  - 0.6
+  - 0.8
+  - 1.0
+output_dir: outputs
+random_seed: 42
